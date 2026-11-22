@@ -9,6 +9,8 @@ export const profile = {
   email: "shayal.sammil@gmail.com",
   linkedin: "https://linkedin.com/in/shayal-sammil",
   linkedinLabel: "linkedin.com/in/shayal-sammil",
+  github: "https://github.com/shayalsammil",
+  githubLabel: "github.com/shayalsammil",
   // Put your résumé PDF in /public (e.g. public/resume.pdf) and set this to "/resume.pdf".
   resumeUrl: "",
   // Your photo, shown beside your name. Save it in public/images
