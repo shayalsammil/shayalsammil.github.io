@@ -68,8 +68,7 @@
   width: 1em;
 }
 
-.linkedin-logo,
-.github-logo {
+.linkedin-logo {
   display: block;
   flex-shrink: 0;
 }
