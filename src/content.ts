@@ -9,6 +9,7 @@ export const profile = {
   email: "shayal.sammil@gmail.com",
   linkedin: "https://linkedin.com/in/shayal-sammil",
   linkedinLabel: "linkedin.com/in/shayal-sammil",
+  github: "https://github.com/shayalsammil",
   // Put your résumé PDF in /public (e.g. public/resume.pdf) and set this to "/resume.pdf".
   resumeUrl: "",
   // Your photo, shown beside your name. Save it in public/images
@@ -20,12 +21,11 @@ export const profile = {
 // Review this wording and make it your own.
 export const goals = {
   statement:
-    "I study Information Technology at Temasek Polytechnic and want to build a career in FinTech, where Software Engineering meets finance. I'm looking for an internship where I can work on real products with an experienced team.",
-  objectives: [
-    "Deepen my technical knowledge beyond the classroom, strengthening my foundations in Software Engineering and Artificial Intelligence through hands-on projects and industry certifications.",
-    "Work in FinTech, building secure and reliable systems such as payments and digital banking that people trust with their money every day.",
-    "Apply what I learn in FinTech and Software Engineering to start a business of my own one day, a digital marketplace platform that connects buyers and sellers through secure, seamless transactions.",
-  ],
+    "I’m an Information Technology student at Temasek Polytechnic, interested in how software can make financial services safer and easier to use. I’m building my skills in Software Engineering and AI through hands-on projects, and I’m looking for an internship where I can contribute, learn from an experienced team, and work on systems people rely on, like payments. In the long term, I’d like to create a digital marketplace that makes buying and selling simple and secure.",
+  // Photo beside the text. To change it, save the new photo in public/images and update
+  // this path and the alt text.
+  photo: "/images/cca/quartermaster.jpg",
+  photoAlt: "Shayal guiding two club members working on laptops",
 };
 
 export const education = [
@@ -148,9 +148,10 @@ export const involvement: Involvement[] = [
   {
     period: "2026 – Present",
     title: "Quartermaster, Information Technology Student Interest Group",
-    image: "/images/cca/quartermaster.jpg",
-    imageAlt: "Shayal guiding two club members working on laptops",
-    imagePosition: "50% 45%",
+    image: "/images/cca/itsig-uiux-workshop.jpeg",
+    imageAlt:
+      "View from the lectern at the IT Student Interest Group UI/UX Workshop 2026, with the opening slide on a laptop and students in the lecture theatre",
+    imagePosition: "50% 60%",
     points: [
       "Oversee the inventory, loan and return of club equipment for 10+ activities, keeping accurate records so that every item is accounted for",
       "Coordinate with committee members before each event to confirm resource needs and prepare equipment on time, ensuring activities run smoothly",

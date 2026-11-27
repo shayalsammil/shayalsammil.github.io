@@ -68,7 +68,8 @@
   width: 1em;
 }
 
-.linkedin-logo {
+.linkedin-logo,
+.github-logo {
   display: block;
   flex-shrink: 0;
 }
@@ -344,9 +345,20 @@
 
 /* Goals */
 .goals {
+  align-items: start;
   display: grid;
-  gap: 3rem;
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 4rem;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 540px);
+}
+
+.goals-photo {
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-md);
+  display: block;
+  height: auto;
+  object-fit: cover;
+  object-position: 50% 62%;
+  width: 100%;
 }
 
 .goals-statement {
@@ -354,19 +366,6 @@
   font-family: var(--serif);
   font-size: clamp(1.3rem, 2.2vw, 1.65rem);
   line-height: 1.45;
-}
-
-.rule-list {
-  border-top: 1px solid var(--rule);
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.rule-list li {
-  border-bottom: 1px solid var(--rule);
-  color: #45443f;
-  padding: 0.9rem 0;
 }
 
 /* Bullet points under each CCA role */
@@ -878,6 +877,15 @@
 
 /* Tablet */
 @media (max-width: 960px) {
+  .goals {
+    gap: 2rem;
+    grid-template-columns: 1fr;
+  }
+
+  .goals-photo {
+    max-width: 520px;
+  }
+
   .row--media {
     grid-template-columns: 200px minmax(0, 1fr);
   }
@@ -899,7 +907,6 @@
     max-width: 280px;
   }
 
-  .goals,
   .contact {
     grid-template-columns: 1fr;
   }
