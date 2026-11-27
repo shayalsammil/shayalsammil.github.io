@@ -4,10 +4,7 @@ import App from './App'
 import './index.css'
 
 // Easter egg for anyone who opens the browser console.
-console.log(
-  '%cwhat are you trying to do here?\n¿qué estás intentando hacer aquí?',
-  'color: #b08d57; font-size: 14px; font-weight: 600;',
-)
+console.log('what are you trying to do here?\n¿qué estás intentando hacer aquí?')
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
