@@ -5,7 +5,7 @@ import './index.css'
 
 // Easter egg for anyone who opens the browser console.
 console.log(
-  '%cwhat are you trying to do here? | ¿qué estás intentando hacer aquí?',
+  '%cwhat are you trying to do here?\n¿qué estás intentando hacer aquí?',
   'color: #b08d57; font-size: 14px; font-weight: 600;',
 )
 
